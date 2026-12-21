@@ -9,3 +9,5 @@ dbt_packages/
 data/
 *.csv
 *.csv.gz
+*.doc
+.user.yml
