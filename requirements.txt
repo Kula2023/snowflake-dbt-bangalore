@@ -1,0 +1,4 @@
+dbt-snowflake==1.12.4
+dbt-core==1.10.13
+snowflake-connector-python
+python-dotenv

@@ -1,0 +1,11 @@
+.env
+profiles.yml
+.venv/
+__pycache__/
+*.pyc
+logs/
+target/
+dbt_packages/
+data/
+*.csv
+*.csv.gz
